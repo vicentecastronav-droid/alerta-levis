@@ -10,7 +10,7 @@ from bs4 import BeautifulSoup
 # ---- CONFIGURA AQUÍ ----
 # Un enlace de producto de levis.cl por línea, entre comillas y con coma
 PRODUCTOS = [
-    "https://PEGA-AQUI-EL-ENLACE",
+    "https://www.levi.cl/sale-hombre",
 ]
 SELECTOR_CSS = ""             # solo si no detecta el precio solo
 CORREO = os.environ.get("CORREO", "")
